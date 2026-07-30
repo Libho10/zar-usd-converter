@@ -4,7 +4,7 @@ crazy on the front-end here)
 # Real-Time ZAR to USD Asset Valuation Engine
 A lightweight full-stack application designed to fetch real-time financial data and calculate asset valuations from South African Rands (ZAR) to US Dollars (USD). 
 
-A good exercise that's I built as a hands-on technical exercise to steer away from gen-AI and master the foundational client-server architecture, asynchronous processing, and clean network communication.
+A good exercise that I built as a hands-on technical exercise to steer away from gen-AI and master the foundational client-server architecture, asynchronous processing, and clean network communication.
 
 ## tech stack
 - **backend:** C# .NET Core (Minimal Web API)
